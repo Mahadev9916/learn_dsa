@@ -1,0 +1,13 @@
+package org.example.corejava.maths;
+
+public class TrailingZeroes {
+    public static void main(String[] args) {
+        int n =100;
+        int count = 0;
+        while (n>0){
+            n/=5;
+            count+= n;
+        }
+        System.out.println(count);
+    }
+}
