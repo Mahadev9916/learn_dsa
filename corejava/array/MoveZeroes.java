@@ -1,4 +1,4 @@
-package org.example.corejava.maths;
+package org.example.corejava.array;
 
 import java.util.Arrays;
 
