@@ -1,4 +1,4 @@
-package org.example.corejava.singleton;
+package org.example.corejava.creationaldesignpattern;
 
 //Lazy Initialization
 /*This works in a single-threaded environment but

@@ -1,4 +1,4 @@
-package org.example.corejava.singleton;
+package org.example.corejava.creationaldesignpattern;
 
 public class EagerSingleton {
     private static final EagerSingleton instance = new EagerSingleton();

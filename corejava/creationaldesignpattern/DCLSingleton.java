@@ -1,4 +1,4 @@
-package org.example.corejava.singleton;
+package org.example.corejava.creationaldesignpattern;
 
 public class DCLSingleton {
 
