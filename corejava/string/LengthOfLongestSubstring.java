@@ -6,7 +6,7 @@ import java.util.Set;
 public class LengthOfLongestSubstring {
     public static void main(String[] args) {
         String str = "pwwkew";
-        lengthOfLongestSubstring(str);
+        System.out.println(lengthOfLongestSubstring(str));
     }
 
     public static int lengthOfLongestSubstring(String s) {
